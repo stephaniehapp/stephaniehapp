@@ -108,7 +108,7 @@ Three searchable playbook sites I wrote and built for hiring managers, interview
 
 ## Let's connect
 
-I'm exploring builder roles: standing up or scaling a talent or people function, leading AI enablement, or a hands-on seat at a scaling company with strong product-market fit and a healthy culture.
+I love connecting with people who are standing up or scaling a talent or people function, leading AI enablement, or growing a company with strong product-market fit and a healthy culture. If you're building something like that, let's swap notes.
 
 [LinkedIn](https://www.linkedin.com/in/stephaniehapp) · [Portfolio](https://stephaniehapp.github.io/)
 
